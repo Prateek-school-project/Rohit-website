@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Request a private Pagani Zonda viewing or atelier experience through this interactive student concept booking page.">
+  <meta name="author" content="Rohit">
+  <meta name="developer" content="Prateek">
+  <meta name="theme-color" content="#f3f1eb">
+  <title>Request a Zonda Experience</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body data-page="booking">
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="creator-stamp" aria-label="Rohit's project, designed and developed with Prateek"><span></span>Project by <strong>Rohit</strong><small> with Prateek</small></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Zonda home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 42 42"><path d="M9 12h23L14 30h20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="33" cy="9" r="3.2" fill="currentColor"/></svg></span><span class="brand-name">ZONDA<small>PAGANI</small></span></a>
+      <nav class="desktop-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="details.html">The Zonda</a><a href="collection.html">Collection</a><a class="active" href="booking.html">Experience</a></nav>
+      <a class="header-cta" href="#booking-form"><span>Start your request</span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a>
+      <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><svg class="icon menu-open" aria-hidden="true"><use href="assets/icons.svg#menu"></use></svg><svg class="icon menu-close" aria-hidden="true"><use href="assets/icons.svg#close"></use></svg></button>
+    </div>
+    <div class="mobile-menu" id="mobile-menu">
+      <nav aria-label="Mobile navigation"><a href="index.html"><span>01</span>Home</a><a href="details.html"><span>02</span>The Zonda</a><a href="collection.html"><span>03</span>Collection</a><a href="booking.html"><span>04</span>Experience</a></nav>
+      <p>Modena, Italy · 44.6471° N, 10.9252° E</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="booking-hero">
+      <div class="container booking-hero-grid">
+        <div class="booking-hero-copy">
+          <div class="breadcrumb reveal"><a href="index.html">Home</a><span>/</span><span>Experience</span></div>
+          <p class="eyebrow reveal"><span class="status-dot"></span> A private invitation</p>
+          <h1 class="reveal">Your moment.<br><em>Your Zonda.</em></h1>
+          <p class="reveal">Choose the machine, set the date and request a personal experience built around the details that matter to you.</p>
+          <div class="booking-promises reveal">
+            <span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#check"></use></svg> Private by design</span>
+            <span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#check"></use></svg> No payment required</span>
+            <span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#check"></use></svg> Tailored to you</span>
+          </div>
+        </div>
+        <div class="booking-hero-art reveal" data-tilt>
+          <div class="booking-orbit" aria-hidden="true"></div>
+          <img src="assets/img/zonda-silver.jpg" alt="Silver Pagani Zonda prepared for a private viewing">
+          <span class="creator-watermark booking-watermark">Rohit's Zonda Project</span>
+          <div class="booking-art-label"><span>PRIVATE VIEWING</span><strong>By appointment.</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section booking-section" id="booking-form">
+      <div class="container booking-layout">
+        <form class="booking-form reveal" id="experience-form">
+          <div class="form-heading"><div><span class="form-step">01</span><h2>Shape your experience</h2></div><p>All fields marked * are required.</p></div>
+
+          <fieldset class="experience-options">
+            <legend>What would you like to do?</legend>
+            <label class="experience-option"><input type="radio" name="experience" value="Private viewing" checked><span><strong>Private viewing</strong><small>Discover the car up close</small></span><i></i></label>
+            <label class="experience-option"><input type="radio" name="experience" value="Atelier tour"><span><strong>Atelier tour</strong><small>Explore craft and materials</small></span><i></i></label>
+            <label class="experience-option"><input type="radio" name="experience" value="Track experience"><span><strong>Track experience</strong><small>Feel the chassis in motion</small></span><i></i></label>
+          </fieldset>
+
+          <div class="form-section-title"><span>02</span><h3>Choose your Zonda</h3></div>
+          <div class="form-grid">
+            <label class="form-field full"><span>Model *</span><select name="model" id="model" required><option value="zonda-760">Zonda 760 — One of one</option><option value="zonda-c12">Zonda C12 S — The original</option><option value="zonda-f">Zonda F — Road evolution</option><option value="zonda-revolucion">Zonda Revolucion — Track focused</option><option value="surprise-me">Surprise me — Curator's choice</option></select><svg class="icon select-icon" aria-hidden="true"><use href="assets/icons.svg#chevron-down"></use></svg></label>
+          </div>
+
+          <div class="form-section-title"><span>03</span><h3>Select a date</h3></div>
+          <div class="form-grid">
+            <label class="form-field"><span>Preferred date *</span><input type="date" name="date" id="preferred-date" required><svg class="icon field-icon" aria-hidden="true"><use href="assets/icons.svg#calendar"></use></svg></label>
+            <label class="form-field"><span>Preferred time *</span><select name="time" id="preferred-time" required><option value="">Select a time</option><option>09:00</option><option>11:00</option><option>13:00</option><option>15:00</option><option>17:00</option></select><svg class="icon select-icon" aria-hidden="true"><use href="assets/icons.svg#chevron-down"></use></svg></label>
+          </div>
+
+          <div class="form-section-title"><span>04</span><h3>Your details</h3></div>
+          <div class="form-grid">
+            <label class="form-field"><span>Full name *</span><input type="text" name="name" autocomplete="name" placeholder="Your name" required></label>
+            <label class="form-field"><span>Email address *</span><input type="email" name="email" autocomplete="email" placeholder="you@example.com" required></label>
+            <label class="form-field"><span>Phone number</span><input type="tel" name="phone" autocomplete="tel" placeholder="+91 98765 43210"></label>
+            <label class="form-field"><span>City *</span><input type="text" name="city" autocomplete="address-level2" placeholder="Your city" required></label>
+            <label class="form-field full"><span>Anything we should know?</span><textarea name="message" rows="4" placeholder="Tell us what you would most like to discover..."></textarea></label>
+          </div>
+
+          <label class="consent-field"><input type="checkbox" name="consent" required><span>I understand this is a student concept demo and that submitting this form does not create a real reservation.</span></label>
+
+          <button class="btn btn-primary submit-btn" type="submit"><span>Request this experience</span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></button>
+          <p class="form-disclaimer">This demo validates and saves your request locally in your browser. No data is sent to a server.</p>
+        </form>
+
+        <aside class="booking-summary reveal" aria-label="Experience summary">
+          <div class="summary-image"><img id="summary-image" src="assets/img/zonda-silver.jpg" alt="Selected Zonda model"><span>YOUR SELECTION</span></div>
+          <div class="summary-content">
+            <p class="summary-eyebrow">The experience</p>
+            <h2 id="summary-model">Zonda 760</h2>
+            <p id="summary-experience">Private viewing</p>
+            <div class="summary-details">
+              <div><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#calendar"></use></svg><span>Date<strong id="summary-date">Choose a date</strong></span></div>
+              <div><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-right"></use></svg><span>Time<strong id="summary-time">Select a time</strong></span></div>
+              <div><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#location"></use></svg><span>Location<strong>Modena, Italy</strong></span></div>
+            </div>
+            <div class="summary-note"><span class="status-dot"></span><p>Availability is illustrative. A real concierge would confirm your preferred slot.</p></div>
+            <div class="summary-divider"></div>
+            <div class="summary-steps"><div><span>01</span><p>Send request</p></div><div><span>02</span><p>Personal confirmation</p></div><div><span>03</span><p>Experience</p></div></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="booking-faq section">
+      <div class="container faq-grid">
+        <div class="reveal"><div class="section-kicker"><span>05</span> Good to know</div><h2>Before you<br><em>arrive.</em></h2><p>A few details for a smoother experience.</p></div>
+        <div class="accordion reveal">
+          <div class="accordion-item"><button type="button" aria-expanded="true"><span>Is this a real booking?</span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#plus"></use></svg></button><div class="accordion-panel"><p>No. This is an interactive school-project concept. Your request is stored only in this browser and is not transmitted or confirmed.</p></div></div>
+          <div class="accordion-item"><button type="button" aria-expanded="false"><span>How long is a private viewing?</span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#plus"></use></svg></button><div class="accordion-panel" hidden><p>A typical private viewing can be imagined as a relaxed 60–90 minute appointment, including design, engineering and craftsmanship.</p></div></div>
+          <div class="accordion-item"><button type="button" aria-expanded="false"><span>Can I request a specific car?</span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#plus"></use></svg></button><div class="accordion-panel" hidden><p>Yes. Choose a model from the list or select “Surprise me” and describe your preferences in the message field.</p></div></div>
+          <div class="accordion-item"><button type="button" aria-expanded="false"><span>What should I bring?</span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#plus"></use></svg></button><div class="accordion-panel" hidden><p>For this concept, simply bring your curiosity. Any real track experience would require separate eligibility, safety and licensing arrangements.</p></div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top"><a class="brand footer-brand" href="index.html" aria-label="Zonda home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 42 42"><path d="M9 12h23L14 30h20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="33" cy="9" r="3.2" fill="currentColor"/></svg></span><span class="brand-name">ZONDA<small>PAGANI</small></span></a><p>Italian soul.<br>Unmistakable form.</p><nav aria-label="Footer navigation"><a href="details.html">The Zonda</a><a href="collection.html">Collection</a><a href="booking.html">Experience</a></nav></div>
+      <div class="footer-bottom"><p>© <span data-year></span> Zonda Student Concept. Independent educational project; not affiliated with Pagani Automobili.</p><a href="collection.html#credits">Image credits <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a><p>Project by <strong>Rohit</strong> · Design &amp; development by <strong>Prateek</strong>.</p></div>
+    </div>
+  </footer>
+
+  <div class="success-modal" id="success-modal" role="dialog" aria-modal="true" aria-labelledby="success-title" hidden>
+    <div class="success-backdrop" data-close-success></div>
+    <div class="success-card">
+      <button class="success-close" type="button" aria-label="Close confirmation" data-close-success><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#close"></use></svg></button>
+      <div class="success-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#check"></use></svg></div>
+      <p class="eyebrow">Request captured</p>
+      <h2 id="success-title">Your Zonda moment<br><em>starts here.</em></h2>
+      <p id="success-message">Your demo request has been saved locally. No real reservation has been created.</p>
+      <div class="success-reference"><span>DEMO REFERENCE</span><strong id="success-reference">ZD-000000</strong></div>
+      <a class="btn btn-primary" href="index.html">Return home <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-right"></use></svg></a>
+    </div>
+  </div>
+</body>
+</html>

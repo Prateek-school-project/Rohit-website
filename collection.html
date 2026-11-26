@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore the Pagani Zonda family through a curated gallery of road cars, track machines and handcrafted details.">
+  <meta name="author" content="Rohit">
+  <meta name="developer" content="Prateek">
+  <meta name="theme-color" content="#f3f1eb">
+  <title>Zonda Collection — Road, Track & Atelier</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body data-page="collection">
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="creator-stamp" aria-label="Rohit's project, designed and developed with Prateek"><span></span>Project by <strong>Rohit</strong><small> with Prateek</small></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Zonda home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 42 42"><path d="M9 12h23L14 30h20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="33" cy="9" r="3.2" fill="currentColor"/></svg></span><span class="brand-name">ZONDA<small>PAGANI</small></span></a>
+      <nav class="desktop-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="details.html">The Zonda</a><a class="active" href="collection.html">Collection</a><a href="booking.html">Experience</a></nav>
+      <a class="header-cta" href="booking.html"><span>Book a private viewing</span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a>
+      <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><svg class="icon menu-open" aria-hidden="true"><use href="assets/icons.svg#menu"></use></svg><svg class="icon menu-close" aria-hidden="true"><use href="assets/icons.svg#close"></use></svg></button>
+    </div>
+    <div class="mobile-menu" id="mobile-menu">
+      <nav aria-label="Mobile navigation"><a href="index.html"><span>01</span>Home</a><a href="details.html"><span>02</span>The Zonda</a><a href="collection.html"><span>03</span>Collection</a><a href="booking.html"><span>04</span>Experience</a></nav>
+      <p>Modena, Italy · 44.6471° N, 10.9252° E</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero collection-hero">
+      <div class="container">
+        <div class="breadcrumb reveal"><a href="index.html">Home</a><span>/</span><span>Collection</span></div>
+        <div class="collection-hero-heading reveal">
+          <p class="eyebrow"><span class="status-dot"></span> The Zonda family</p>
+          <h1>A family of<br><em>individuals.</em></h1>
+          <p>No two are quite the same. Explore the road cars, track specialists and extraordinary details that make every Zonda unmistakable.</p>
+        </div>
+        <div class="collection-hero-art reveal" data-tilt>
+          <div class="collection-ring ring-a" aria-hidden="true"></div>
+          <div class="collection-ring ring-b" aria-hidden="true"></div>
+          <div class="collection-hero-image"><img src="assets/img/zonda-low.jpg" alt="Silver Pagani Zonda in a private collection" fetchpriority="high"><span class="creator-watermark">Rohit's Zonda Project</span></div>
+          <div class="collection-hero-caption"><span>01 / SILVER</span><span>ZONDA C12 · RHD</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section gallery-section">
+      <div class="container">
+        <div class="gallery-toolbar reveal">
+          <div class="filter-bar" role="group" aria-label="Filter gallery">
+            <button class="active" type="button" data-filter="all" aria-pressed="true">All <span>06</span></button>
+            <button type="button" data-filter="road" aria-pressed="false">Road <span>03</span></button>
+            <button type="button" data-filter="track" aria-pressed="false">Track <span>01</span></button>
+            <button type="button" data-filter="detail" aria-pressed="false">Details <span>02</span></button>
+          </div>
+          <p><span class="status-dot"></span> Click any image to explore</p>
+        </div>
+
+        <div class="gallery-grid">
+          <article class="gallery-card gallery-wide reveal" data-category="road" data-lightbox data-title="Zonda 760" data-description="Silver paint, exposed carbon fibre and one-of-one aerodynamic details.">
+            <button class="gallery-image" type="button" aria-label="Open image of silver Zonda 760">
+              <img src="assets/img/zonda-silver.jpg" alt="Silver Pagani Zonda 760-inspired car" loading="lazy">
+              <span class="gallery-zoom"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#plus"></use></svg></span>
+              <span class="gallery-number">01</span>
+            </button>
+            <div class="gallery-info"><div><span class="model-tag">ROAD / ONE OF ONE</span><h2>Zonda 760</h2></div><a href="booking.html?model=zonda-760" aria-label="Request a Zonda 760 viewing"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a></div>
+          </article>
+
+          <article class="gallery-card gallery-tall reveal" data-category="track" data-lightbox data-title="Zonda Revolucion" data-description="Track-focused aerodynamics, gold wheels and a motorsport heart.">
+            <button class="gallery-image" type="button" aria-label="Open image of Zonda Revolucion">
+              <img src="assets/img/zonda-revolucion.jpg" alt="Pagani Zonda Revolucion at a track event" loading="lazy">
+              <span class="gallery-zoom"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#plus"></use></svg></span>
+              <span class="gallery-number">02</span>
+            </button>
+            <div class="gallery-info"><div><span class="model-tag">TRACK</span><h2>Revolucion</h2></div><a href="booking.html?model=zonda-revolucion" aria-label="Request a Zonda Revolucion viewing"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a></div>
+          </article>
+
+          <article class="gallery-card reveal" data-category="road" data-lightbox data-title="Zonda C12 S" data-description="The original formula: a sweeping canopy, compact cabin and unmistakable nose.">
+            <button class="gallery-image" type="button" aria-label="Open image of blue Zonda C12 S">
+              <img src="assets/img/zonda-uno.jpg" alt="Blue Pagani Zonda C12 in a showroom" loading="lazy">
+              <span class="gallery-zoom"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#plus"></use></svg></span>
+              <span class="gallery-number">03</span>
+            </button>
+            <div class="gallery-info"><div><span class="model-tag">ROAD</span><h2>C12 S</h2></div><a href="booking.html?model=zonda-c12" aria-label="Request a Zonda C12 S viewing"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a></div>
+          </article>
+
+          <article class="gallery-card reveal" data-category="detail" data-lightbox data-title="The Atelier" data-description="A tactile cockpit of exposed carbon fibre, stitched leather and mechanical instruments.">
+            <button class="gallery-image" type="button" aria-label="Open image of Zonda interior">
+              <img src="assets/img/zonda-interior.jpg" alt="Pagani Zonda interior and instrument cluster" loading="lazy">
+              <span class="gallery-zoom"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#plus"></use></svg></span>
+              <span class="gallery-number">04</span>
+            </button>
+            <div class="gallery-info"><div><span class="model-tag">DETAIL / ATELIER</span><h2>Human touch</h2></div><a href="details.html#anatomy" aria-label="Explore Zonda craftsmanship"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a></div>
+          </article>
+
+          <article class="gallery-card gallery-wide reveal" data-category="road" data-lightbox data-title="Zonda C12 RHD" data-description="A low, wide stance and the classic four-light face of the early Zonda.">
+            <button class="gallery-image" type="button" aria-label="Open image of silver Zonda C12">
+              <img src="assets/img/zonda-low.jpg" alt="Silver Pagani Zonda C12 front view" loading="lazy">
+              <span class="gallery-zoom"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#plus"></use></svg></span>
+              <span class="gallery-number">05</span>
+            </button>
+            <div class="gallery-info"><div><span class="model-tag">ROAD / COLLECTION</span><h2>Silver C12</h2></div><a href="booking.html?model=zonda-c12" aria-label="Request a silver C12 viewing"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a></div>
+          </article>
+
+          <article class="gallery-card reveal" data-category="detail" data-lightbox data-title="Engineering, exposed" data-description="Forged wheels, carbon-ceramic braking and beautifully resolved hardware.">
+            <button class="gallery-image" type="button" aria-label="Open image of Zonda wheel detail">
+              <img src="assets/img/zonda-wheel.jpg" alt="Pagani Zonda forged wheel and yellow brake caliper" loading="lazy">
+              <span class="gallery-zoom"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#plus"></use></svg></span>
+              <span class="gallery-number">06</span>
+            </button>
+            <div class="gallery-info"><div><span class="model-tag">DETAIL / ENGINEERING</span><h2>Perfectly resolved</h2></div><a href="details.html#specifications" aria-label="Explore Zonda engineering"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="collection-quote">
+      <div class="container reveal">
+        <span class="quote-number">“</span>
+        <blockquote>The Zonda does not follow fashion.<br><em>It outlasts it.</em></blockquote>
+        <p>More than two decades after its debut, its silhouette remains one of the most recognisable in automotive design.</p>
+      </div>
+    </section>
+
+    <section class="section credits-section" id="credits">
+      <div class="container credits-grid">
+        <div class="reveal"><div class="section-kicker"><span>06</span> Image credits</div><h2>Photography,<br><em>properly credited.</em></h2><p>All photographs are sourced from Wikimedia Commons and used under their respective licences. Click a credit to view the original file and licence details.</p></div>
+        <div class="credit-list reveal">
+          <a href="https://commons.wikimedia.org/wiki/File:Silver_Pagani_Zonda_C12_DKEng.jpg" target="_blank" rel="noopener noreferrer"><span>Silver Zonda</span><strong>MrWalkr · CC BY-SA 4.0</strong><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a>
+          <a href="https://commons.wikimedia.org/wiki/File:Pagani_Zonda_C12_RHD_Low.jpg" target="_blank" rel="noopener noreferrer"><span>Silver C12 RHD</span><strong>MrWalkr · CC BY-SA 4.0</strong><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a>
+          <a href="https://commons.wikimedia.org/wiki/File:Pagani_Zonda_Uno_front.jpg" target="_blank" rel="noopener noreferrer"><span>Blue C12</span><strong>Jorismb · Public domain</strong><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a>
+          <a href="https://commons.wikimedia.org/wiki/File:Pagani_Zonda_Revolucion.jpg" target="_blank" rel="noopener noreferrer"><span>Zonda Revolucion</span><strong>Calreyn88 · CC BY-SA 4.0</strong><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a>
+          <a href="https://commons.wikimedia.org/wiki/File:InteriorOfZondaAbsolute.jpg" target="_blank" rel="noopener noreferrer"><span>Interior</span><strong>Axelstep · CC BY 3.0</strong><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a>
+          <a href="https://commons.wikimedia.org/wiki/File:Pagani_Zonda_PS_wheel_-_Flickr_-_exfordy.jpg" target="_blank" rel="noopener noreferrer"><span>Wheel detail</span><strong>Brian Snelson · CC BY 2.0</strong><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="experience-cta compact-cta">
+      <div class="experience-bg" aria-hidden="true"></div>
+      <div class="container experience-inner reveal"><p class="eyebrow light"><span class="status-dot"></span> Make it personal</p><h2>Which Zonda<br><em>speaks to you?</em></h2><p>Tell our concept concierge which expression you would like to explore.</p><a class="btn btn-light" href="booking.html">Start your request <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top"><a class="brand footer-brand" href="index.html" aria-label="Zonda home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 42 42"><path d="M9 12h23L14 30h20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="33" cy="9" r="3.2" fill="currentColor"/></svg></span><span class="brand-name">ZONDA<small>PAGANI</small></span></a><p>Italian soul.<br>Unmistakable form.</p><nav aria-label="Footer navigation"><a href="details.html">The Zonda</a><a href="collection.html">Collection</a><a href="booking.html">Experience</a></nav></div>
+      <div class="footer-bottom"><p>© <span data-year></span> Zonda Student Concept. Independent educational project; not affiliated with Pagani Automobili.</p><a href="collection.html#credits">Image credits <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg></a><p>Project by <strong>Rohit</strong> · Design &amp; development by <strong>Prateek</strong>.</p></div>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+    <div class="lightbox-backdrop" data-close-lightbox></div>
+    <div class="lightbox-content">
+      <button class="lightbox-close" type="button" aria-label="Close image viewer" data-close-lightbox><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#close"></use></svg></button>
+      <img id="lightbox-image" src="" alt="">
+      <div class="lightbox-caption"><div><span id="lightbox-index">01 / 06</span><h2 id="lightbox-title">Zonda</h2><p id="lightbox-description"></p></div><div class="lightbox-nav"><button type="button" id="lightbox-prev" aria-label="Previous image"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-right"></use></svg></button><button type="button" id="lightbox-next" aria-label="Next image"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-right"></use></svg></button></div></div>
+    </div>
+  </div>
+</body>
+</html>
